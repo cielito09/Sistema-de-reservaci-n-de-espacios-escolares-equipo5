@@ -1,5 +1,3 @@
-<<<<<<< Updated upstream
-=======
 <?php
 $host = "localhost";
 $basedatos = "reservaciones_escolares";
@@ -16,9 +14,6 @@ try {
             PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC
         ]
     );
-} catch(PDOException $error) {
-    echo ("Error de conexion".$error."<br>");
-    die("No fue posible conectar a la base de datos.");
+} catch (PDOException $error) {
+    die("Error de conexion: " . $error->getMessage());
 }
-?>
->>>>>>> Stashed changes

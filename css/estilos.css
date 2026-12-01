@@ -1,0 +1,128 @@
+/* Fondo general */
+body {
+    background-color: #f5f7f2;
+}
+
+/* Nombre del sistema */
+.logo {
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 20px;
+}
+
+/* Menú lateral */
+.sidebar {
+    min-height: calc(100vh - 56px);
+    background-color: #ffffff;
+    border-right: 1px solid #dee2e6;
+}
+
+/* Enlaces del menú */
+.sidebar a {
+    display: block;
+    padding: 12px 12px;
+    color: #495057;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-bottom: 4px;
+}
+
+/* Efecto al pasar el cursor */
+.sidebar a:hover {
+    background-color: #e8f5e9;
+    color: #00A14B;
+}
+
+/* Sección seleccionada */
+.sidebar a.activo {
+    background-color: #e2f2e5;
+    color: #008c42;
+    font-weight: 600;
+    border-left: 4px solid #F26D23;
+}
+
+/* Contenido principal */
+.contenido {
+    padding: 30px;
+}
+
+/* Tarjetas de resumen */
+.tarjeta-resumen {
+    border: none;
+    border-radius: 14px;
+    border-top: 4px solid #00A14B;
+}
+
+/* Números */
+.numero {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0;
+    color: #008c42;
+}
+
+/* Pie de página */
+footer {
+    font-size: 0.85rem;
+    color: #777777;
+}
+
+/* Logotipo */
+.img-logo {
+    height: 40px;
+    width: auto;
+    margin-right: 10px;
+    object-fit: contain;
+}
+
+/* Grupo de botones */
+.grupo-botones {
+    text-align: right;
+}
+
+/* Botones principales */
+.btn-primary {
+    background-color: #00A14B;
+    border-color: #00A14B;
+}
+
+.btn-primary:hover {
+    background-color: #008c42;
+    border-color: #008c42;
+}
+
+/* Botones de advertencia */
+.btn-warning {
+    background-color: #F26D23;
+    border-color: #F26D23;
+    color: #ffffff;
+}
+
+.btn-warning:hover {
+    background-color: #d95712;
+    border-color: #d95712;
+    color: #ffffff;
+}
+
+/* Encabezados */
+h1, h2, h3, h4 {
+    color: #333333;
+}
+
+/* Barra superior */
+.navbar {
+    background-color: #00A14B !important;
+}
+
+/* Tablas */
+.table thead {
+    background-color: #e2f2e5;
+}
+
+.table thead th {
+    color: #008c42;
+}
