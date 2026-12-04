@@ -1,9 +1,9 @@
-/* Fondo general */
+/* fondo b */
 body {
-    background-color: #f5f7f2;
+    background-color: #f6f4f5;
 }
 
-/* Nombre del sistema */
+/* logo b */
 .logo {
     font-weight: 700;
     letter-spacing: 0.5px;
@@ -14,115 +14,92 @@ body {
     font-size: 20px;
 }
 
-/* Menú lateral */
+/* menu b */
 .sidebar {
-    min-height: calc(100vh - 56px);
+    min-height: calc(100vh - 50px);
     background-color: #ffffff;
-    border-right: 1px solid #dee2e6;
+    border-right: 1px solid #e5d8dc;
 }
 
-/* Enlaces del menú */
 .sidebar a {
     display: block;
-    padding: 12px 12px;
-    color: #495057;
+    padding: 12px 10px;
+    color: #5a1829;
     text-decoration: none;
     border-radius: 8px;
     margin-bottom: 4px;
 }
 
-/* Efecto al pasar el cursor */
 .sidebar a:hover {
-    background-color: #e8f5e9;
-    color: #00A14B;
+    background-color: #f8ecef;
+    color: #7a1c34;
 }
 
-/* Sección seleccionada */
 .sidebar a.activo {
-    background-color: #e2f2e5;
-    color: #008c42;
+    background-color: #7a1c34;
+    color: #ffffff;
     font-weight: 600;
-    border-left: 4px solid #F26D23;
 }
 
-/* Contenido principal */
+/* contenido b */
 .contenido {
     padding: 30px;
 }
 
-/* Tarjetas de resumen */
+/* tarjetas b */
 .tarjeta-resumen {
     border: none;
     border-radius: 14px;
-    border-top: 4px solid #00A14B;
+    border-left: 4px solid #841d36;
 }
 
-/* Números */
+/* numeros b */
 .numero {
     font-size: 2rem;
     font-weight: 700;
-    margin: 0;
-    color: #008c42;
+    color: #7a1c34;
 }
 
-/* Pie de página */
+/* pie b */
 footer {
     font-size: 0.85rem;
-    color: #777777;
 }
 
-/* Logotipo */
+/* img b */
 .img-logo {
-    height: 40px;
-    width: auto;
-    margin-right: 10px;
-    object-fit: contain;
+    height: 32px;
+    width: 32px;
 }
 
-/* Grupo de botones */
+/* botones b */
 .grupo-botones {
     text-align: right;
 }
-
-/* Botones principales */
-.btn-primary {
-    background-color: #00A14B;
-    border-color: #00A14B;
-}
-
-.btn-primary:hover {
-    background-color: #008c42;
-    border-color: #008c42;
-}
-
-/* Botones de advertencia */
-.btn-warning {
-    background-color: #F26D23;
-    border-color: #F26D23;
-    color: #ffffff;
-}
-
-.btn-warning:hover {
-    background-color: #d95712;
-    border-color: #d95712;
-    color: #ffffff;
-}
-
-/* Encabezados */
-h1, h2, h3, h4 {
-    color: #333333;
-}
-
-/* Barra superior */
+/* barra superior */
 .navbar {
-    background-color: #00A14B !important;
+    background-color: #781D3A !important;
 }
 
-/* Tablas */
-.table thead {
-    background-color: #e2f2e5;
+/* texto de la barra */
+.navbar .navbar-brand,
+.navbar .navbar-text {
+    color: #ffffff !important;
 }
 
-.table thead th {
-    color: #008c42;
+/* enlaces seleccionados */
+.sidebar a.activo {
+    background-color: #f3e4e9;
+    color: #781D3A;
+    border-left: 4px solid #781D3A;
+    font-weight: 600;
+}
+
+/* tarjetas */
+.tarjeta-resumen {
+    border-top: 4px solid #781D3A;
+}
+
+/* numeros */
+.numero {
+    color: #781D3A;
 }
